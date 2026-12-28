@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Kan Bağışı</string>
+    <string name="nav_home">Ana Sayfa</string>
+    <string name="nav_donors">Bağışçılar</string>
+    <string name="nav_stats">Grafikler</string>
+    <string name="search_hint">TCKN, ad, şehir veya kan grubu ara…</string>
+    <string name="action_add_donor">Bağışçı Ekle</string>
+    <string name="action_donate">Bağış Yaptı</string>
+    <string name="action_settings">Ayarlar</string>
+    <string name="action_back">Geri</string>
+    <string name="action_edit">Düzenle</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_call">Ara</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_retry">Tekrar Gönder</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_cancel">İptal</string>
+    <string name="today_stats_title">Bugünkü Bağış İstatistiği</string>
+    <string name="blood_group_distribution">Kan Grubu Dağılımı</string>
+    <string name="recent_donations">Son Bağışlar</string>
+    <string name="all_blood_types">Tümü</string>
+    <string name="empty_donors_title">Henüz bağışçı kaydı yok</string>
+    <string name="empty_donors_subtitle">İlk bağışçınızı ekleyerek bağış takibine ve istatistiklere hemen başlayabilirsiniz.</string>
+    <string name="empty_search_title">Arama sonucu bulunamadı</string>
+    <string name="empty_search_subtitle">TCKN, ad soyad, şehir veya kan grubu filtresini değiştirerek tekrar deneyin.</string>
+</resources>

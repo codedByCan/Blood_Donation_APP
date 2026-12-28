@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold white blood drop strictly inside 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,24 C54,24 31,49.5 31,64 C31,76.7 41.3,87 54,87 C66.7,87 77,76.7 77,64 C77,49.5 54,24 54,24 Z" />
+    <!-- Subtle inner highlight drop sheen -->
+    <path
+        android:fillColor="#1AD60032"
+        android:pathData="M54,29 C54,29 71,50.5 71,63 C71,72.9 63.4,81 54,81 C61.5,79 66,71.5 66,63 C66,53 54,29 54,29 Z" />
+    <!-- Crisp crimson medical plus centered inside the blood drop -->
+    <path
+        android:fillColor="#FFD60032"
+        android:pathData="M50.5,53 H57.5 V60.5 H65 V67.5 H57.5 V75 H50.5 V67.5 H43 V60.5 H50.5 Z" />
+</vector>
